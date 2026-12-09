@@ -1,0 +1,17 @@
+{
+  "name": "ascendyaprivate",
+  "private": true,
+  "description": "asceNDYA monorepo: all apps and shared packages",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
